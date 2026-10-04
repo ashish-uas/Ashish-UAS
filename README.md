@@ -14,11 +14,11 @@ My interests include .
 
 ## ✈️ What I Do
 
-- 🛩️ Flight dynamics and conrol 
-- 🛩️ UAS Flight simulation, testing and data analysis  (PX4, ArduPilot for Multi-rotor and Fixed-wing UAS)
+- 🛩️ Flight dynamics and control 
+- 🛩️ UAS Flight simulation, testing and data analysis  (PX4, ArduPilot based Multi-rotor and Fixed-wing UAS)
 - 📊 State estimation for UAS
-- 🧠 Machine learning for UAS modeling
-- ⚙️ Control systems & stability analysis
+- 🧠 Machine learning algorithm applied to UAS 
+- ⚙️ Control systems & aerial robotics
 
 ---
 
