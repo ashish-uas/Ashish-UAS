@@ -2,6 +2,6 @@
 
 I'm a Ph.D. student in aerospace engineering at the University of Kansas.
 
-I study how small unmanned aircraft fly in strong winds, near mountain slopes, and in other challenging conditions. My goal is to help researchers use these aircraft reliably in more places and for a wider range of field experiments.
+My goal is to expand where researchers can fly small unmanned aircraft and what they can measure in the field. In one project, I use multirotor flight data to [estimate wind speed and direction](https://ashish-uas.github.io/#wind-estimation) near the ground.
 
 [Visit my academic website for projects, publications, and my CV.](https://ashish-uas.github.io/)
