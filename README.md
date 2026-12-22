@@ -1,7 +1,7 @@
 # Hi, I'm Ashish Karki 👋
 
-I'm an aerospace engineering Ph.D. student at the University of Kansas. At [CReSIS](https://cresis.ku.edu/people/ashish-karki), I estimate wind speed and direction from multirotor flight data.
+I'm a Ph.D. student in aerospace engineering at the University of Kansas.
 
-My broader goal is to expand where researchers can use small unmanned aircraft for field experiments, including in strong winds and near mountain slopes.
+I study how small unmanned aircraft fly in strong winds, near mountain slopes, and in other challenging conditions. My goal is to help researchers use these aircraft reliably in more places and for a wider range of field experiments.
 
 [Visit my academic website for projects, publications, and my CV.](https://ashish-uas.github.io/)
